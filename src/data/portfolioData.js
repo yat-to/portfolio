@@ -3,10 +3,10 @@ export const personalInfo = {
   shortName: "Hidayat",
   brandName: "Hidayat.dev",
   monogram: "MHD",
-  role: "Full-Stack Software Engineer & System Architect",
-  tagline: "Membangun Sistem Informasi & Aplikasi Web yang Tangguh, Terintegrasi, dan Siap Skalabilitas.",
+  role: "Partner Digitalisasi Bisnis & Pembuat Aplikasi Web",
+  tagline: "Rapikan Operasional Usaha, Pantau Stok & Transaksi Bisnis Lebih Mudah dalam Satu Sistem.",
   subTagline:
-    "Full-Stack Software Engineer & System Architect yang berdedikasi membangun sistem informasi tangguh, aplikasi web bisnis (SaaS), dan integrasi API efisien dari alur bisnis hingga server produksi.",
+    "Saya membantu pemilik usaha, UMKM, dan perusahaan memiliki aplikasi kasir, sistem pemesanan online, hingga laporan keuangan otomatis yang disesuaikan dengan alur kerja bisnis Anda—sehingga usaha lebih terkontrol dan hemat waktu.",
   location: "Indonesia",
   experienceYears: "5+ Tahun",
   whatsappNumber: "6282188131296",
@@ -14,280 +14,336 @@ export const personalInfo = {
   email: "mhidayatdarmawan@gmail.com",
   github: "https://github.com",
   linkedin: "https://linkedin.com",
-  status: "Tersedia untuk Proyek Baru & Konsultasi Sistem",
+  status: "Tersedia untuk Konsultasi & Pembuatan Sistem",
   stats: [
     { value: "5+ Thn", label: "Pengalaman" },
-    { value: "10+", label: "Sistem & Proyek" },
-    { value: "100%", label: "Komitmen Kualitas" },
+    { value: "10+", label: "Sistem Terpasang" },
+    { value: "100%", label: "Fokus Kebutuhan Klien" },
   ],
 };
 
 export const services = [
   {
-    id: "custom-saas",
-    title: "Custom Web & SaaS Development",
-    tagline: "Aplikasi Bisnis & Operasional Kustom",
+    id: "pos-stok",
+    title: "Aplikasi Kasir (POS) & Kontrol Stok",
+    tagline: "Pencatatan Penjualan & Gudang Anti Selisih",
     description:
-      "Pengembangan aplikasi web bisnis khusus seperti Point of Sale (POS), sistem inventori multi-cabang, reservasi, dan platform operasional dengan arsitektur scalable.",
+      "Solusi untuk toko ritel, kuliner (F&B), frozen food, maupun usaha multi-cabang agar transaksi kasir tercatat rapi, stok bahan baku terpantau, dan laporan laba rugi keluar otomatis.",
     deliverables: [
-      "Arsitektur modular, efisien, dan siap skalabilitas",
-      "UI/UX modern, intuitif, dan responsif di semua perangkat",
-      "Otomatisasi kalkulasi keuangan dan rekap transaksi akurat",
+      "Pantau omzet & stok semua cabang dari HP atau laptop",
+      "Cetak struk belanja & kirim nota digital ke WhatsApp",
+      "Rekap penjualan harian dan hitung laba-rugi otomatis",
     ],
-    techStack: ["Next.js", "React", "NestJS / Node.js", "PostgreSQL", "Prisma"],
-    badge: "UMKM & Bisnis",
+    badge: "Paling Diminati UMKM",
   },
   {
-    id: "enterprise-public-sector",
-    title: "Enterprise & Public Sector Systems",
-    tagline: "Tata Kelola & Monitoring Berbasis Data",
+    id: "order-qris",
+    title: "Sistem Pemesanan Online & QRIS",
+    tagline: "Kurangi Antrean & Percepat Layanan Pelanggan",
     description:
-      "Sistem informasi instansi dan korporasi untuk monitoring pengadaan LKPP (SiRUP & LPSE), inventarisasi aset daerah berbasis GIS, dan dashboard analitik eksekutif real-time.",
+      "Permudah pelanggan memesan menu lewat scan QR di meja restoran/kafe atau melakukan booking jadwal jasa secara mandiri, lengkap dengan pembayaran QRIS yang terkonfirmasi otomatis.",
     deliverables: [
-      "Integrasi otomatis dengan API LKPP (SiRUP & LPSE)",
-      "Pemetaan spasial Web-GIS & visualisasi data dinamis",
-      "Sistem audit trail dan hak akses berjenjang (RBAC)",
+      "Pelanggan pesan langsung tanpa perlu download aplikasi",
+      "Pembayaran QRIS otomatis terverifikasi tanpa cek mutasi manual",
+      "Pesanan langsung tampil di layar dapur atau admin",
     ],
-    techStack: ["Vue.js / React", "Node.js", "MySQL / PostgreSQL", "GIS Mapping"],
-    badge: "Instansi & Korporasi",
+    badge: "Restoran, Kafe & Jasa",
   },
   {
-    id: "integration-server-security",
-    title: "System Integration & Server Security",
-    tagline: "Konektivitas API & Infrastruktur VPS Tangguh",
+    id: "web-operasional",
+    title: "Website Perusahaan & Sistem Internal",
+    tagline: "Tingkatkan Kredibilitas & Rapikan Administrasi",
     description:
-      "Pemasangan payment gateway QRIS dinamis, WhatsApp gateway otomatis, sinkronisasi antar-database, serta konfigurasi server VPS Linux (Nginx, SSL, dan hardening).",
+      "Pembuatan website company profile profesional untuk menarik lebih banyak pelanggan, maupun sistem pencatatan internal (data aset, jadwal, keuangan, atau pengadaan) sesuai SOP usaha Anda.",
     deliverables: [
-      "Payment Gateway QRIS & WhatsApp notification otomatis",
-      "Konfigurasi Linux VPS, Nginx Reverse Proxy, dan SSL/TLS",
-      "Proteksi firewall server, monitoring uptime, dan automasi backup",
+      "Tampilan modern yang rapi diakses lewat HP dan desktop",
+      "Alur kerja sistem mengikuti kebiasaan operasional tim Anda",
+      "Hak akses terpisah antara pemilik, admin, dan staf",
     ],
-    techStack: ["RESTful API", "QRIS Gateway", "WhatsApp API", "Ubuntu VPS", "Nginx"],
-    badge: "Infrastruktur & API",
+    badge: "Swasta, UMKM & Instansi",
+  },
+  {
+    id: "integrasi-maintenance",
+    title: "Integrasi WhatsApp, Payment & Perawatan",
+    tagline: "Sistem Berjalan Otomatis, Cepat & Selalu Online",
+    description:
+      "Menghubungkan aplikasi Anda dengan notifikasi WhatsApp otomatis, payment gateway, serta memastikan server selalu stabil, aman dari gangguan, dan data ter-backup rutin.",
+    deliverables: [
+      "Notifikasi tagihan, OTP, dan status order otomatis via WhatsApp",
+      "Setup domain, sertifikat keamanan (HTTPS), dan server cepat",
+      "Pemeliharaan berkala dan backup data rutin anti hilang",
+    ],
+    badge: "Otomasi & Keamanan",
   },
 ];
 
 export const caseStudies = [
   {
-    id: "perak-konsel",
-    title: "PERAK KONSEL",
-    subtitle: "Monitoring Pengadaan & API LKPP",
-    category: "Enterprise & Sektor Publik",
-    categoryKey: "enterprise",
-    client: "Bagian Pengadaan Barang & Jasa Daerah",
-    tech: ["Vue.js", "Node.js", "MySQL", "LKPP API"],
-    badge: "Integrasi API Nasional",
-    image: "/images/project/perak.png",
-    summary:
-      "Sistem monitoring pengadaan barang/jasa daerah yang terintegrasi otomatis dengan API SiRUP & LPSE LKPP.",
-    problem:
-      "Monitoring paket lelang sebelumnya dilakukan manual dari dokumen terpisah, menimbulkan risiko keterlambatan laporan dan inkonsistensi data anggaran.",
-    solution:
-      "Membangun dashboard terpusat dengan scheduler otomatis penarik data API LKPP secara real-time dan rekapitulasi instan.",
-    keyFeatures: [
-      "Sinkronisasi data otomatis dengan API SiRUP & LPSE LKPP",
-      "Dashboard analitik real-time progress anggaran pengadaan",
-      "Filter status tender dan ekspor laporan format evaluasi",
-    ],
-    architecture:
-      "Backend Node.js dengan cron scheduler yang memetakan data API LKPP ke database MySQL tanpa membebani interaksi pengguna.",
-    impact:
-      "Mempersingkat rekapitulasi data pengadaan dari 3 hari menjadi hitungan detik serta mencegah duplikasi paket lelang.",
-  },
-  {
-    id: "sikola-pindara",
-    title: "SIKOLA PINDARA",
-    subtitle: "Inventarisasi Aset Daerah & Web-GIS",
-    category: "Enterprise & Sektor Publik",
-    categoryKey: "enterprise",
-    client: "Dinas Pendidikan & Kebudayaan Daerah",
-    tech: ["React", "Redux", "Express", "GIS Mapping"],
-    badge: "Sistem GIS & Inventaris",
-    image: "/images/project/sikola-pindara.png",
-    summary:
-      "Digitalisasi inventaris aset dan sarana sekolah daerah dengan pemetaan spasial dan status kondisi fisik real-time.",
-    problem:
-      "Pendataan ribuan aset gedung dan sarana sekolah di pelosok rawan usang dan tumpang tindih kepemilikan.",
-    solution:
-      "Membangun platform aset berbasis Web-GIS dengan titik koordinat terverifikasi dan riwayat kelayakan fasilitas.",
-    keyFeatures: [
-      "Peta interaktif koordinat fasilitas pendidikan dengan clustering dinamis",
-      "Klasifikasi kondisi fisik aset (baik, rusak ringan, rusak berat)",
-      "Alur verifikasi berjenjang dari operator sekolah hingga dinas",
-    ],
-    architecture:
-      "Aplikasi React dengan manajemen state Redux untuk performa peta yang responsif, dipadukan Express API query spasial.",
-    impact:
-      "Meningkatkan akurasi penyaluran bantuan renovasi gedung hingga 95% berbasis data faktual lapangan.",
-  },
-  {
     id: "flexpos-saas",
     title: "FlexPOS",
-    subtitle: "SaaS Point of Sale & Multi-Cabang",
-    category: "SaaS & Bisnis Komersial",
-    categoryKey: "saas",
-    client: "UMKM F&B & Ritel Modern",
+    subtitle: "Aplikasi Kasir & Kontrol Stok Multi-Cabang",
+    category: "Bisnis & UMKM",
+    categoryKey: "bisnis",
+    client: "UMKM F&B, Frozen Food & Ritel",
     tech: ["Next.js", "NestJS", "PostgreSQL", "Prisma"],
-    badge: "Cloud SaaS Ready",
+    badge: "Kasir & Stok",
     summary:
-      "Aplikasi kasir cloud multi-cabang dengan manajemen resep bahan baku (HPP) dan laporan laba-rugi otomatis.",
+      "Aplikasi kasir berbasis web untuk membantu pemilik usaha memantau penjualan, mutasi stok antar-cabang, dan laporan keuntungan harian secara real-time.",
     problem:
-      "Pemilik UMKM kesulitan memantau stok bahan baku di banyak cabang dan sering mengalami selisih kas harian.",
+      "Pemilik usaha kesulitan mengawasi transaksi di banyak cabang, sering terjadi selisih stok bahan baku, dan butuh waktu berjam-jam untuk rekap tutup buku harian.",
     solution:
-      "Mengembangkan aplikasi kasir web responsif dengan transfer stok antar-outlet, resep HPP otomatis, dan hak akses kasir aman.",
+      "Membangun aplikasi kasir terpusat dengan pencatatan resep bahan baku otomatis, transfer stok antar-outlet, dan dashboard laporan laba-rugi instan.",
     keyFeatures: [
-      "Mode kasir cepat dengan barcode scanner dan struk thermal",
-      "Manajemen stok multi-cabang dan mutasi antar-outlet",
-      "Perhitungan HPP otomatis dan laporan laba-rugi harian",
+      "Kasir cepat dengan dukungan barcode scanner & cetak struk thermal",
+      "Kontrol stok multi-cabang & peringatan otomatis saat stok menipis",
+      "Laporan penjualan, kas masuk/keluar, dan laba-rugi harian otomatis",
     ],
-    architecture:
-      "Frontend Next.js App Router berkecepatan tinggi, didukung backend NestJS modular dengan caching PostgreSQL + Redis.",
-    impact:
-      "Menekan kebocoran bahan baku hingga 80% dan memangkas waktu tutup buku harian dari 2 jam menjadi 5 menit.",
+    result:
+      "Menekan kebocoran stok hingga 80% dan memangkas waktu tutup buku harian pemilik usaha dari 2 jam menjadi hanya 5 menit.",
   },
   {
     id: "scandine-qr",
     title: "ScanDine",
-    subtitle: "QR Self-Order & Pembayaran QRIS",
-    category: "SaaS & Bisnis Komersial",
-    categoryKey: "saas",
+    subtitle: "Sistem Pesan Mandiri QR Meja & Bayar QRIS",
+    category: "Bisnis & UMKM",
+    categoryKey: "bisnis",
     client: "Restoran, Kafe & Food Court",
     tech: ["Next.js", "Node.js", "QRIS API", "Socket.io"],
-    badge: "Fintech & Smart Order",
+    badge: "Self-Order QRIS",
     summary:
-      "Sistem pemesanan mandiri via scan QR meja tanpa unduh aplikasi, terintegrasi Kitchen Display dan QRIS dinamis.",
+      "Sistem pemesanan mandiri di mana tamu cukup scan QR di meja untuk memesan dan membayar via QRIS tanpa antre di kasir.",
     problem:
-      "Antrean kasir menumpuk di jam sibuk dan pelayan rawan salah mencatat pesanan tamu.",
+      "Saat jam ramai, antrean kasir menumpuk dan pelayan sering salah mencatat pesanan tamu sehingga perputaran meja menjadi lambat.",
     solution:
-      "Pemesanan langsung via QR meja dengan token dinamis anti-fiktif, order terkirim otomatis ke layar dapur, dan bayar QRIS instan.",
+      "Membuat menu digital berbasis QR meja dengan token sesi aman yang langsung mengirim pesanan ke layar dapur dan memverifikasi pembayaran QRIS secara otomatis.",
     keyFeatures: [
-      "Akses menu langsung via browser ponsel tanpa install aplikasi",
-      "Token sesi dinamis pada QR meja untuk keamanan pemesanan",
-      "Kitchen Display System (KDS) real-time dan pembayaran QRIS otomatis",
+      "Pesan langsung dari browser HP tamu tanpa perlu install aplikasi",
+      "Pembayaran QRIS terverifikasi otomatis atau bayar tunai di kasir",
+      "Layar status dapur (Kitchen Display) real-time tanpa salah catat",
     ],
-    architecture:
-      "Komunikasi full-duplex WebSocket Socket.io untuk sinkronisasi seketika antara tamu, kasir, dan dapur.",
-    impact:
-      "Meningkatkan perputaran meja restoran hingga 35% dan menghilangkan kesalahan pencatatan menu.",
+    result:
+      "Meningkatkan perputaran meja restoran sebesar 35% dan menghilangkan kesalahan pencatatan menu hingga 100%.",
+  },
+  {
+    id: "perak-konsel",
+    title: "PERAK KONSEL",
+    subtitle: "Sistem Monitoring Pengadaan & Integrasi LKPP",
+    category: "Instansi & Organisasi",
+    categoryKey: "instansi",
+    client: "Bagian Pengadaan Barang & Jasa Daerah",
+    tech: ["Vue.js", "Node.js", "MySQL", "LKPP API"],
+    badge: "Monitoring Data",
+    image: "/images/project/perak.png",
+    summary:
+      "Dashboard pemantauan paket pengadaan barang dan jasa yang terhubung otomatis dengan portal resmi LKPP (SiRUP & LPSE).",
+    problem:
+      "Rekapitulasi paket pengadaan sebelumnya dilakukan manual dari dokumen terpisah, memakan waktu lama dan rawan selisih data anggaran.",
+    solution:
+      "Membangun sistem penarik data otomatis dari API LKPP ke satu dashboard terpusat yang mudah dipantau pimpinan dan tim auditor.",
+    keyFeatures: [
+      "Sinkronisasi data otomatis terjadwal dengan SiRUP & LPSE LKPP",
+      "Dashboard progres realisasi anggaran pengadaan secara real-time",
+      "Ekspor laporan evaluasi format PDF & Excel dalam satu klik",
+    ],
+    result:
+      "Mempersingkat waktu rekapitulasi laporan pengadaan dari 3 hari kerja menjadi hitungan detik tanpa duplikasi data.",
+  },
+  {
+    id: "sikola-pindara",
+    title: "SIKOLA PINDARA",
+    subtitle: "Inventarisasi Aset & Pemetaan Lokasi Sekolah",
+    category: "Instansi & Organisasi",
+    categoryKey: "instansi",
+    client: "Dinas Pendidikan & Kebudayaan Daerah",
+    tech: ["React", "Redux", "Express", "Leaflet GIS"],
+    badge: "Peta & Aset",
+    image: "/images/project/sikola-pindara.png",
+    summary:
+      "Platform pendataan aset gedung dan fasilitas sekolah yang dilengkapi peta lokasi dan laporan kondisi fisik secara akurat.",
+    problem:
+      "Data kondisi ribuan gedung dan sarana sekolah di daerah pelosok sering tidak mutakhir sehingga menyulitkan penentuan prioritas perbaikan.",
+    solution:
+      "Membangun sistem inventaris berbasis peta interaktif dengan titik koordinat lokasi, foto kondisi lapangan, dan verifikasi berjenjang.",
+    keyFeatures: [
+      "Peta interaktif sebaran lokasi sekolah & kondisi aset bangunan",
+      "Klasifikasi status kelayakan fasilitas (baik, rusak ringan, rusak berat)",
+      "Alur verifikasi berjenjang dari operator sekolah hingga dinas",
+    ],
+    result:
+      "Meningkatkan ketepatan sasaran penyaluran bantuan renovasi fasilitas hingga 95% berbasis data faktual lapangan.",
   },
   {
     id: "gali-integral",
     title: "GaLi Integral",
-    subtitle: "Platform Matematika Interaktif",
-    category: "Edukasi & Web Interaktif",
-    categoryKey: "edtech",
-    client: "Institusi Pendidikan & Siswa",
-    tech: ["Vue.js", "Tailwind CSS", "Canvas API"],
-    badge: "Visual Interaktif",
+    subtitle: "Platform Belajar Matematika Interaktif Berbasis Web",
+    category: "Edukasi",
+    categoryKey: "edukasi",
+    client: "Institusi Pendidikan & Pelajar",
+    tech: ["Vue.js", "Tailwind CSS", "Canvas API", "MathJax"],
+    badge: "Web Interaktif",
     image: "/images/project/gali-integral.png",
     summary:
-      "Aplikasi web interaktif untuk memvisualisasikan kurva kalkulus dan partisi integral secara dinamis.",
+      "Aplikasi pembelajaran web yang mengubah konsep kalkulus integral menjadi grafik kurva interaktif yang mudah dipahami siswa.",
     problem:
-      "Konsep luas daerah integral terasa abstrak dan sulit dipahami siswa bila hanya menggunakan buku teks cetak.",
+      "Materi integral dan luas daerah di bawah kurva sulit dibayangkan siswa apabila hanya dipelajari melalui buku teks cetak.",
     solution:
-      "Menghadirkan grafik kalkulus dinamis dengan slider fungsi di mana partisi Riemann terkalkulasi otomatis.",
+      "Merancang simulasi grafik interaktif di browser di mana siswa bisa menggeser batas kurva dan melihat hasil perhitungan secara langsung.",
     keyFeatures: [
-      "Plotting grafik kurva matematika dengan parameter dinamis",
-      "Visualisasi interaktif jumlah partisi Riemann 60fps",
-      "Modul latihan soal dengan umpan balik langkah bertahap",
+      "Visualisasi grafik kurva matematika interaktif dengan slider dinamis",
+      "Simulasi perhitungan partisi luas daerah secara otomatis",
+      "Latihan soal interaktif dengan pembahasan langkah demi langkah",
     ],
-    architecture:
-      "Rendering kurva berbasis HTML5 Canvas dengan reaktivitas Vue.js untuk performa visual ringan dan mulus.",
-    impact:
-      "Mempermudah pemahaman konsep logika integral secara visual bagi ratusan pelajar.",
+    result:
+      "Membantu ratusan pelajar memahami konsep visual integral dengan cara yang lebih cepat, ringan, dan menyenangkan.",
+  },
+];
+
+export const pricingPackages = [
+  {
+    id: "company-profile",
+    name: "Website Bisnis & Company Profile",
+    tagline: "Untuk UMKM & Jasa yang Ingin Tampil Profesional",
+    price: "Mulai Rp 1,5 Jt",
+    period: "Sekali Bayar (Estimasi)",
+    popular: false,
+    description:
+      "Cocok untuk toko, klinik, konsultan, atau perusahaan yang membutuhkan profil online meyakinkan dan terhubung langsung ke WhatsApp.",
+    features: [
+      "Desain modern, rapi, dan responsif di HP & Laptop",
+      "Hingga 5 halaman utama (Beranda, Layanan, Galeri, Tentang, Kontak)",
+      "Tombol konsultasi langsung ke WhatsApp & Google Maps",
+      "Gratis optimasi dasar agar mudah ditemukan di Google",
+      "Setup domain, hosting/server & sertifikat SSL (HTTPS)",
+      "Garansi perbaikan error 1 bulan + panduan edit konten",
+    ],
+    ctaText: "Tanya Paket Ini",
+  },
+  {
+    id: "business-app",
+    name: "Aplikasi Bisnis (POS / Pemesanan)",
+    tagline: "Untuk Toko, Kafe, Restoran & Usaha Berkembang",
+    price: "Mulai Rp 4,5 Jt",
+    period: "Sesuai Kebutuhan Fitur",
+    popular: true,
+    description:
+      "Pilihan terbaik bagi pemilik usaha yang ingin merapikan transaksi kasir, mengontrol stok barang, menerima order QR/online, dan melihat laporan laba-rugi.",
+    features: [
+      "Sistem kasir, manajemen stok, atau pemesanan pelanggan",
+      "Dashboard pemilik usaha untuk pantau omzet & laporan harian",
+      "Hak akses terpisah (Pemilik, Admin, Kasir/Staf)",
+      "Cetak struk belanja atau kirim nota digital",
+      "Konsultasi alur bisnis sebelum pengerjaan dimulai",
+      "Garansi perbaikan bug 3 bulan + pelatihan tim/kasir",
+    ],
+    ctaText: "Konsultasi Paket Bisnis",
+  },
+  {
+    id: "custom-system",
+    name: "Sistem Kustom & Integrasi Penuh",
+    tagline: "Untuk Perusahaan, Multi-Cabang & Instansi",
+    price: "Custom",
+    period: "Berdasarkan Ruang Lingkup",
+    popular: false,
+    description:
+      "Dirancang khusus untuk kebutuhan operasional kompleks seperti multi-cabang, integrasi pembayaran QRIS otomatis, WhatsApp Gateway, atau sistem instansi.",
+    features: [
+      "Analisis alur kerja mendalam & perancangan sistem dari nol",
+      "Integrasi Payment Gateway (QRIS/VA) & WhatsApp Otomatis",
+      "Sinkronisasi antar-cabang atau koneksi API pihak ketiga",
+      "Setup server VPS khusus, keamanan ekstra & backup rutin",
+      "Demo progres berkala setiap minggu (sprint)",
+      "Dokumentasi lengkap + opsi pemeliharaan jangka panjang",
+    ],
+    ctaText: "Diskusikan Kebutuhan",
   },
 ];
 
 export const workflowSteps = [
   {
     step: "01",
-    title: "Analisis Alur Bisnis & Kebutuhan",
-    phase: "Discovery & Blueprint",
+    title: "Diskusi Kebutuhan Usaha",
+    phase: "Konsultasi Gratis",
     description:
-      "Membedah alur operasional dan kebutuhan spesifik bisnis Anda untuk merumuskan spesifikasi fungsional yang tepat sasaran.",
+      "Kita berdiskusi santai mengenai masalah yang sedang dihadapi usaha Anda agar sistem yang dibuat benar-benar tepat sasaran.",
     deliverables: [
-      "Dokumen Alur Bisnis & Scope of Work (SOW)",
-      "Daftar Kebutuhan Fungsional Sistem",
-      "Estimasi Timeline & Milestones Realistis",
+      "Pemetaan alur kerja bisnis Anda",
+      "Daftar fitur yang paling dibutuhkan",
+      "Estimasi biaya & waktu pengerjaan yang jelas",
     ],
   },
   {
     step: "02",
-    title: "Perancangan Arsitektur & UI/UX",
-    phase: "Architecture & Design",
+    title: "Perancangan Tampilan & Alur",
+    phase: "Desain & Persetujuan",
     description:
-      "Merancang skema database, struktur REST API, pemetaan keamanan, dan antarmuka modern yang nyaman dipakai pengguna.",
+      "Menyusun rancangan tampilan dan alur penggunaan aplikasi agar mudah dipakai oleh Anda maupun karyawan tanpa bingung.",
     deliverables: [
-      "Skema Database Ternormalisasi (ERD)",
-      "Dokumentasi Endpoint API & Autentikasi",
-      "Wireframe & Desain Antarmuka Responsif",
+      "Gambaran alur data & hak akses pengguna",
+      "Pratinjau desain tampilan yang nyaman di HP & PC",
+      "Kesepakatan desain sebelum masuk tahap pembuatan",
     ],
   },
   {
     step: "03",
-    title: "Pengembangan Terstruktur (Sprint)",
-    phase: "Iterative Development",
+    title: "Pembuatan & Uji Coba Berkala",
+    phase: "Pengerjaan Terpantau",
     description:
-      "Eksekusi kode frontend dan backend modular standar industri dengan demo progres berkala pada setiap fase sprint.",
+      "Sistem dibangun secara bertahap. Anda akan diberikan akses link uji coba untuk melihat dan mengetes progres secara langsung.",
     deliverables: [
-      "Struktur kode rapi, modular, dan teruji",
-      "Integrasi komponen antarmuka dengan API backend",
-      "Pembaruan berkala via staging demo privat",
+      "Laporan perkembangan berkala setiap minggu",
+      "Link demo privat untuk uji coba langsung oleh Anda",
+      "Penyesuaian detail apabila ada masukan di tengah jalan",
     ],
   },
   {
     step: "04",
-    title: "Pengujian & Deployment Server Aman",
-    phase: "QA, Security & Launch",
+    title: "Peluncuran & Pengamanan",
+    phase: "Siap Pakai (Live)",
     description:
-      "Pengujian menyeluruh, konfigurasi VPS Linux produksi, Nginx reverse proxy, SSL, firewall, dan migrasi domain.",
+      "Aplikasi dipasang ke domain dan server yang cepat serta aman, lengkap dengan pengujian menyeluruh sebelum dipakai operasional.",
     deliverables: [
-      "Uji fungsionalitas & proteksi keamanan dasar",
-      "Setup Production Server (Nginx, PM2/Docker, SSL)",
-      "Monitoring uptime dan prosedur backup berkala",
+      "Uji coba transaksi & keamanan data sebelum rilis",
+      "Pemasangan ke domain resmi & server siap pakai",
+      "Pengaturan backup data otomatis agar data usaha aman",
     ],
   },
   {
     step: "05",
-    title: "Garansi & Pemeliharaan",
-    phase: "Post-Launch Warranty",
+    title: "Pelatihan & Garansi",
+    phase: "Pendampingan",
     description:
-      "Pendampingan pasca-peluncuran, panduan operasional admin, dan garansi perbaikan bug agar sistem berjalan stabil.",
+      "Setelah sistem berjalan, Anda dan tim akan dipandu cara menggunakannya beserta garansi perbaikan jika ditemukan kendala.",
     deliverables: [
-      "Buku Panduan Operasional Sistem untuk Tim Anda",
-      "Garansi perbaikan bug pasca-rilis",
-      "Dukungan teknis dan konsultasi pengembangan fitur",
+      "Panduan penggunaan tertulis / video untuk staf Anda",
+      "Sesi pelatihan singkat penggunaan sistem",
+      "Garansi perbaikan bug pasca-peluncuran",
     ],
   },
 ];
 
 export const valuePropositions = [
   {
-    title: "Orientasi Solusi Nyata",
+    title: "Komunikasi Langsung dengan Developer",
     description:
-      "Membangun sistem yang menyelesaikan masalah riil di lapangan, bukan sekadar menulis baris kode.",
-    metric: "100%",
-    metricLabel: "Fokus Solusi",
+      "Anda berdiskusi langsung dengan orang yang membangun sistemnya—tanpa perantara sales—sehingga ide dan revisi cepat dipahami tanpa miskomunikasi.",
+    tag: "Tanpa Perantara",
   },
   {
-    title: "Arsitektur Full-Stack",
+    title: "Solusi Disesuaikan Kebutuhan Bisnis",
     description:
-      "Satu pintu keahlian dari frontend intuitif, backend tangguh, hingga server Linux yang aman.",
-    metric: "End-to-End",
-    metricLabel: "Single Contact",
+      "Sistem dibuat mengikuti cara kerja usaha Anda yang sebenarnya, bukan memaksa tim Anda mengubah kebiasaan kerja demi mengikuti aplikasi kaku.",
+    tag: "Fleksibel & Tepat Guna",
   },
   {
-    title: "Transparan & Terukur",
+    title: "Progres Pengerjaan Dapat Dipantau",
     description:
-      "Pengerjaan bertahap dengan laporan progres sprint berkala tanpa spekulasi.",
-    metric: "Sprint",
-    metricLabel: "Demo Berkala",
+      "Tidak ada cerita proyek menghilang tanpa kabar. Anda menerima update progres rutin serta link demo untuk melihat hasil kerja secara nyata.",
+    tag: "Transparan",
   },
   {
-    title: "Garansi Pasca Launch",
+    title: "Dokumentasi & Panduan Penggunaan",
     description:
-      "Garansi fungsionalitas dan pendampingan memastikan sistem beroperasi tanpa cemas.",
-    metric: "Garansi",
-    metricLabel: "Bebas Cemas",
+      "Setiap sistem diserahkan bersama buku panduan praktis dan pendampingan agar Anda maupun karyawan baru dapat langsung mengoperasikannya dengan mudah.",
+    tag: "Siap Pakai Tim",
   },
 ];
